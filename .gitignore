@@ -1,0 +1,19 @@
+# 本地运行生成的崩溃转储与日志
+*.dmp
+*.rpt
+*.log
+
+# 本地工具目录（scrcpy 等）
+/tools/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 编辑器 / 系统文件
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
